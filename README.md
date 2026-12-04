@@ -1,4 +1,4 @@
-<center><img src="images/Logo.png" alt="go-part-gen logo" width="256" height="256"></center>
+<p align="center"><img src="https://raw.githubusercontent.com/go-part-gen/brand/refs/heads/main/png/color/go-part-gen.png" alt="go-partition-generator logo" width="256" height="256"></p>
 
 # Go Partition Generator CLI (`go-part-gen`)
 
@@ -169,14 +169,14 @@ entry02,data,binary,World
 entry03,data,base64,SGVsbG8gV29ybGQ=
 entry04,data,hex2bin,48656c6c6f20576f726c64
 ns3,namespace,,
-entry01,file,string,test/file.txt
-entry02,file,binary,test/file.bin
-entry03,file,base64,test/file.b64
-entry04,file,hex2bin,test/file.hex
+entry01,file,string,testdata/file.txt
+entry02,file,binary,testdata/file.bin
+entry03,file,base64,testdata/file.b64
+entry04,file,hex2bin,testdata/file.hex
 ns4,namespace,,
-entry01,file,string,test/medium.txt
-entry02,file,binary,test/medium.txt
-entry03,file,binary,test/medium.txt
+entry01,file,string,testdata/medium.txt
+entry02,file,binary,testdata/medium.txt
+entry03,file,binary,testdata/medium.txt
 ```
 
 ## License
